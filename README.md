@@ -118,7 +118,7 @@ checksum("dshaw", encoding: "base64") //编码结果为"ZQqUVHrY/wDVxePI1U6FA9Vm
 checksum("1234567890~!@#$%^&*()_+", encoding: "base64") //编码结果为"y/2OsHK1CaQ8gXH3NYZOCeffDr9TjYx1bSeJEGnHj0c="
 ```
 
-#### 3.2.4 计算给定文件的哈希值,采用默认Hex编码
+#### 3.2.4 计算给定文件的哈希值,采用Base64编码
 
 ```cangjie
 checksumFile("test/fixtures/dshaw.txt", encoding: "base64") //编码结果为"ZQqUVHrY/wDVxePI1U6FA9VmuKsAKdwom1u0KU45uSo="
