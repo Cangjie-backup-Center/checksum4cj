@@ -3,8 +3,6 @@ package checksumcj.test
 import std.unittest.*
 import std.unittest.testmacro.*
 import checksumcj.*
-import std.os.*
-import std.fs.Directory
 import std.fs.FSException
 
 //github的所有单元测试
