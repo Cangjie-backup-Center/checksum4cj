@@ -64,6 +64,38 @@
 cjpm build
 ```
 
+如果想使用 CLI 工具，需要使用以下命令进行编译：
+
+```shell
+cjc checksum.cj checksum-cli.cj
+```
+
+编译完成后，可以通过以下命令运行 CLI 工具：
+
+```shell
+./main
+```
+
+CLI 工具支持以下参数：
+
+- `-a` 或 `--algorithm`: 指定要使用的哈希算法，默认是 `SHA256`。可选的算法包括 `MD5`, `SHA1`, `SHA224`, `SHA256`, `SHA384`, `SHA512`, `SM3`。  
+  **示例**: 
+  ```shell
+  ./main -a sha1 ./file.txt
+  ```
+
+- `-e` 或 `--encoding`: 指定编码格式，默认为 `Hex`。可以选择其他编码格式，如 `Base64`。  
+  **示例**: 
+  ```shell
+  ./main -e base64 ./file.txt
+  ```
+
+- `-v` 或 `--verbose`: 是否启用详细输出模式。此参数不需要额外的值，只需包含它即可启用详细模式。  
+  **示例**: 
+  ```shell
+  ./main -v ./file.txt
+  ```
+
 ### 3.2 功能示例
 #### 3.2.1 计算给定字符串的哈希值,采用默认Hex编码
 
