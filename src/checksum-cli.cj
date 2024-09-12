@@ -19,7 +19,7 @@ main(args: Array<String>): Unit {
     let ao: ArgOpt = ArgOpt(args, shortArgName, longArgName)
 
     // 获取解析的参数值
-    var algorithm: String = ao.getArg("-a") ?? "sha-256" // 获取 -a 参数，默认值为 sha-256
+    var algorithm: String = ao.getArg("-a") ?? "sha256" // 获取 -a 参数，默认值为 sha256
     var encoding: String = ao.getArg("-e") ?? "hex" // 获取 -e 参数，默认值为 hex
     var verbose: Bool = ao.getArg("--verbose") != None || ao.getArg("-v") != None // 获取 --verbose 参数或 -v 参数
 
