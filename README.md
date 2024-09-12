@@ -75,7 +75,6 @@ checksum("1234567890~!@#$%^&*()_+") //编码结果为"cbfd8eb072b509a43c8171f735
 #### 3.2.2 计算给定文件的哈希值,采用默认Hex编码
 
 ```cangjie
-checksumFile
 checksumFile("test/fixtures/dshaw.txt") //编码结果为"650a94547ad8ff00d5c5e3c8d54e8503d566b8ab0029dc289b5bb4294e39b92a"
 checksumFile("test/fixtures/1px.gif") //编码结果为"db7164038271366318dc041126f07aafe9bf671340966f4765948d0b07f6c5cc"
 ```
@@ -90,7 +89,6 @@ checksum("1234567890~!@#$%^&*()_+", encoding: "base64") //编码结果为"y/2OsH
 #### 3.2.4 计算给定文件的哈希值,采用默认Hex编码
 
 ```cangjie
-checksumFile
 checksumFile("test/fixtures/dshaw.txt", encoding: "base64") //编码结果为"ZQqUVHrY/wDVxePI1U6FA9VmuKsAKdwom1u0KU45uSo="
 checksumFile("test/fixtures/1px.gif", encoding: "base64") //编码结果为"23FkA4JxNmMY3AQRJvB6r+m/ZxNAlm9HZZSNCwf2xcw="
 ```
