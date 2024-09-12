@@ -124,32 +124,71 @@ CLI 工具支持以下参数：
   ```
 
 ### 3.3 功能示例
-#### 3.3.1 计算给定字符串的哈希值,采用默认Hex编码
+#### 3.3.1 计算给定字符串的哈希值,采用默认SHA256算法、默认Hex编码
 
 ```cangjie
-checksum("dshaw") //编码结果为"650a94547ad8ff00d5c5e3c8d54e8503d566b8ab0029dc289b5bb4294e39b92a"
-checksum("1234567890~!@#$%^&*()_+") //编码结果为"cbfd8eb072b509a43c8171f735864e09e7df0ebf538d8c756d27891069c78f47"
+import checksumcj.*
+
+main(): Int64 {
+
+    let hash1 = checksum("dshaw")
+    println(hash1)  //编码结果为"650a94547ad8ff00d5c5e3c8d54e8503d566b8ab0029dc289b5bb4294e39b92a"
+
+    let hash2 = checksum("1234567890~!@#$%^&*()_+")
+    println(hash2)  //编码结果为"cbfd8eb072b509a43c8171f735864e09e7df0ebf538d8c756d27891069c78f47"
+
+    return 0
+}
 ```
 
-#### 3.3.2 计算给定文件的哈希值,采用默认Hex编码
+#### 3.3.2 计算给定文件的哈希值,采用默认SHA256算法、默认Hex编码
 
 ```cangjie
-checksumFile("test/fixtures/dshaw.txt") //编码结果为"650a94547ad8ff00d5c5e3c8d54e8503d566b8ab0029dc289b5bb4294e39b92a"
-checksumFile("test/fixtures/1px.gif") //编码结果为"db7164038271366318dc041126f07aafe9bf671340966f4765948d0b07f6c5cc"
+import checksumcj.*
+
+main(): Int64 {
+    let hash1 = checksumFile("src/fixtures/dshaw.txt")
+    println(hash1)  //编码结果为"650a94547ad8ff00d5c5e3c8d54e8503d566b8ab0029dc289b5bb4294e39b92a"
+
+    let hash2 = checksumFile("src/fixtures/1px.gif")
+    println(hash2)   //编码结果为"db7164038271366318dc041126f07aafe9bf671340966f4765948d0b07f6c5cc"
+
+    return 0
+}
 ```
 
-#### 3.3.3 计算给定字符串的哈希值,采用Base64编码
+#### 3.3.3 计算给定字符串的哈希值,采用默认SHA256算法、Base64编码
 
 ```cangjie
-checksum("dshaw", encoding: "base64") //编码结果为"ZQqUVHrY/wDVxePI1U6FA9VmuKsAKdwom1u0KU45uSo="
-checksum("1234567890~!@#$%^&*()_+", encoding: "base64") //编码结果为"y/2OsHK1CaQ8gXH3NYZOCeffDr9TjYx1bSeJEGnHj0c="
+import checksumcj.*
+
+main(): Int64 {
+
+    let hash1 = checksum("dshaw", encoding: "base64")
+    println(hash1)  //编码结果为"ZQqUVHrY/wDVxePI1U6FA9VmuKsAKdwom1u0KU45uSo="
+
+    let hash2 = checksum("1234567890~!@#$%^&*()_+", encoding: "base64")
+    println(hash2)  //编码结果为"y/2OsHK1CaQ8gXH3NYZOCeffDr9TjYx1bSeJEGnHj0c="
+
+    return 0
+}
 ```
 
-#### 3.3.4 计算给定文件的哈希值,采用Base64编码
+#### 3.3.4 计算给定文件的哈希值,采用默认SHA256算法、Base64编码
 
 ```cangjie
-checksumFile("test/fixtures/dshaw.txt", encoding: "base64") //编码结果为"ZQqUVHrY/wDVxePI1U6FA9VmuKsAKdwom1u0KU45uSo="
-checksumFile("test/fixtures/1px.gif", encoding: "base64") //编码结果为"23FkA4JxNmMY3AQRJvB6r+m/ZxNAlm9HZZSNCwf2xcw="
+import checksumcj.*
+
+main(): Int64 {
+
+    let hash1 = checksumFile("src/fixtures/dshaw.txt", encoding: "base64")
+    println(hash1)  //编码结果为"ZQqUVHrY/wDVxePI1U6FA9VmuKsAKdwom1u0KU45uSo="
+
+    let hash2 = checksumFile("src/fixtures/1px.gif", encoding: "base64")
+    println(hash2)  //编码结果为"23FkA4JxNmMY3AQRJvB6r+m/ZxNAlm9HZZSNCwf2xcw="
+
+    return 0
+}
 ```
 
 ## 5参与贡献
