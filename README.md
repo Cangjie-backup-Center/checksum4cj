@@ -58,7 +58,34 @@
 
 ## 3 使用说明
 
-### 3.1 编译构建（Win/Linux/Mac）
+### 3.1 导入方式
+
+在 `cjpm.toml` 中的 `[dependencies]` 内添加如下内容：
+
+```toml
+checksumcj = { git = "https://gitcode.com/RainBoWli6/checksumcj" }
+```
+
+添加后 `cjpm.toml` 如下所示：
+
+```toml
+[dependencies]
+  checksumcj = { git = "https://gitcode.com/RainBoWli6/checksumcj" }
+
+[package]
+  cjc-version = "0.53.4"
+  compile-option = ""
+  description = "nothing here"
+  link-option = ""
+  name = "your_package_name_here"
+  output-type = "executable"
+  src-dir = ""
+  target-dir = ""
+  version = "1.0.0"
+  package-configuration = {}
+```
+
+### 3.2 编译构建（Win/Linux/Mac）
 
 ```shell
 cjpm build
@@ -96,29 +123,29 @@ CLI 工具支持以下参数：
   ./main -v ./file.txt
   ```
 
-### 3.2 功能示例
-#### 3.2.1 计算给定字符串的哈希值,采用默认Hex编码
+### 3.3 功能示例
+#### 3.3.1 计算给定字符串的哈希值,采用默认Hex编码
 
 ```cangjie
 checksum("dshaw") //编码结果为"650a94547ad8ff00d5c5e3c8d54e8503d566b8ab0029dc289b5bb4294e39b92a"
 checksum("1234567890~!@#$%^&*()_+") //编码结果为"cbfd8eb072b509a43c8171f735864e09e7df0ebf538d8c756d27891069c78f47"
 ```
 
-#### 3.2.2 计算给定文件的哈希值,采用默认Hex编码
+#### 3.3.2 计算给定文件的哈希值,采用默认Hex编码
 
 ```cangjie
 checksumFile("test/fixtures/dshaw.txt") //编码结果为"650a94547ad8ff00d5c5e3c8d54e8503d566b8ab0029dc289b5bb4294e39b92a"
 checksumFile("test/fixtures/1px.gif") //编码结果为"db7164038271366318dc041126f07aafe9bf671340966f4765948d0b07f6c5cc"
 ```
 
-#### 3.2.3 计算给定字符串的哈希值,采用Base64编码
+#### 3.3.3 计算给定字符串的哈希值,采用Base64编码
 
 ```cangjie
 checksum("dshaw", encoding: "base64") //编码结果为"ZQqUVHrY/wDVxePI1U6FA9VmuKsAKdwom1u0KU45uSo="
 checksum("1234567890~!@#$%^&*()_+", encoding: "base64") //编码结果为"y/2OsHK1CaQ8gXH3NYZOCeffDr9TjYx1bSeJEGnHj0c="
 ```
 
-#### 3.2.4 计算给定文件的哈希值,采用Base64编码
+#### 3.3.4 计算给定文件的哈希值,采用Base64编码
 
 ```cangjie
 checksumFile("test/fixtures/dshaw.txt", encoding: "base64") //编码结果为"ZQqUVHrY/wDVxePI1U6FA9VmuKsAKdwom1u0KU45uSo="
@@ -128,8 +155,6 @@ checksumFile("test/fixtures/1px.gif", encoding: "base64") //编码结果为"23Fk
 ## 5参与贡献
 
 本项目由 [SIGCANGJIE / 仓颉兴趣组](https://gitcode.com/SIGCANGJIE) 实现并维护。技术支持和意见反馈请提Issue。
-
-本项目是仓颉兴趣组 [一星级里程碑项目](https://gitcode.com/SIGCANGJIE/homepage/wiki/CompentencyModel.md)。
 
 本项目基于 MIT License，欢迎给我们提交PR，欢迎参与任何形式的贡献。
 
