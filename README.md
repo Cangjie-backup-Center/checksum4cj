@@ -52,9 +52,9 @@
 
 | 名称                                                         | 用途                                                         |
 | :----------------------------------------------------------- | :----------------------------------------------------------- |
-| `public func checksum(data: String, algorithm: String = DEFAULT_ALGORITHM, encoding: String = DEFAULT_ENCODING): String`    | 计算给定字符串的哈希值。使用指定的摘要算法和编码方式。默认为 sha256 算法和 hex 编码。 |
-| `public func checksum(data: Array<Byte>, algorithm!: String = DEFAULT_ALGORITHM, encoding!: String = DEFAULT_ENCODING): String` | 计算给定字节数组的哈希值。使用指定的摘要算法和编码方式。默认为 sha256 算法和 hex 编码。                         |
-| `public func checksumFile(file: String, algorithm!: String = DEFAULT_ALGORITHM, encoding!: String = DEFAULT_ENCODING): String`| 计算给定文件的哈希值。使用指定的摘要算法和编码方式。默认为 sha256 算法和 hex 编码。如果文件不存在或路径无效，则抛出异常。                        |
+| `public func checksum(data: String, algorithm: String = DEFAULT_ALGORITHM, encoding: String = DEFAULT_ENCODING): String`    | 计算给定字符串的哈希值。使用指定的摘要算法和编码方式。默认为 SHA256 算法和 Hex 编码。 |
+| `public func checksum(data: Array<Byte>, algorithm!: String = DEFAULT_ALGORITHM, encoding!: String = DEFAULT_ENCODING): String` | 计算给定字节数组的哈希值。使用指定的摘要算法和编码方式。默认为 SHA256 算法和 Hex 编码。                         |
+| `public func checksumFile(file: String, algorithm!: String = DEFAULT_ALGORITHM, encoding!: String = DEFAULT_ENCODING): String`| 计算给定文件的哈希值。使用指定的摘要算法和编码方式。默认为 SHA256 算法和 Hex 编码。如果文件不存在或路径无效，则抛出异常。                        |
 
 ## 3 使用说明
 
