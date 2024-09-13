@@ -14,21 +14,21 @@ private const DEFAULT_ENCODING: String = "hex"
 
 public func checksum(data: String, algorithm!: String = DEFAULT_ALGORITHM, encoding!: String = DEFAULT_ENCODING): String {
     var instance: Digest
-    let algorithm2lower = algorithm.trim().toLower() // 统一转换为小写
+    let algorithmLower = algorithm.trim().toLower() // 统一转换为小写
 
-    if (algorithm2lower == "md5") {
+    if (algorithmLower == "md5") {
         instance = MD5()
-    } else if (algorithm2lower == "sha1") {
+    } else if (algorithmLower == "sha1") {
         instance = SHA1()
-    } else if (algorithm2lower == "sha224") {
+    } else if (algorithmLower == "sha224") {
         instance = SHA224()
-    } else if (algorithm2lower == "sha256") {
+    } else if (algorithmLower == "sha256") {
         instance = SHA256()
-    } else if (algorithm2lower == "sha384") {
+    } else if (algorithmLower == "sha384") {
         instance = SHA384()
-    } else if (algorithm2lower == "sha512") {
+    } else if (algorithmLower == "sha512") {
         instance = SHA512()
-    } else if (algorithm2lower == "sm3") {
+    } else if (algorithmLower == "sm3") {
         instance = SM3()
     } else {
         println("Unknown algorithm: " + algorithm + " is currently not supported.")
@@ -39,21 +39,21 @@ public func checksum(data: String, algorithm!: String = DEFAULT_ALGORITHM, encod
 
 public func checksum(data: Array<Byte>, algorithm!: String = DEFAULT_ALGORITHM, encoding!: String = DEFAULT_ENCODING): String {
     var instance: Digest
-    let algorithm2lower = algorithm.trim().toLower() // 统一转换为小写
+    let algorithmLower = algorithm.trim().toLower() // 统一转换为小写
 
-    if (algorithm2lower == "md5") {
+    if (algorithmLower == "md5") {
         instance = MD5()
-    } else if (algorithm2lower == "sha1") {
+    } else if (algorithmLower == "sha1") {
         instance = SHA1()
-    } else if (algorithm2lower == "sha224") {
+    } else if (algorithmLower == "sha224") {
         instance = SHA224()
-    } else if (algorithm2lower == "sha256") {
+    } else if (algorithmLower == "sha256") {
         instance = SHA256()
-    } else if (algorithm2lower == "sha384") {
+    } else if (algorithmLower == "sha384") {
         instance = SHA384()
-    } else if (algorithm2lower == "sha512") {
+    } else if (algorithmLower == "sha512") {
         instance = SHA512()
-    } else if (algorithm2lower == "sm3") {
+    } else if (algorithmLower == "sm3") {
         instance = SM3()
     } else {
         println("Unknown algorithm: " + algorithm + " is currently not supported.")
@@ -91,10 +91,10 @@ private func calculateAndEncode(instance: Digest, data: String, encoding: String
 }
 
 private func encodeResult(md: Array<Byte>, encoding: String): String {
-    let encoding2lower = encoding.trim().toLower() // 统一转换为小写
-    if (encoding2lower == "hex") {
+    let encodingLower = encoding.trim().toLower() // 统一转换为小写
+    if (encodingLower == "hex") {
         return toHexString(md)
-    } else if (encoding2lower == "base64") {
+    } else if (encodingLower == "base64") {
         return toBase64String(md)
     } else {
         println("Unknown encoding: " + encoding + ", defaulting to Hex encoding")
