@@ -14,7 +14,7 @@
 ### 1.1 项目特性
 
 1. 本项目是使用仓颉实现的一个简单的计算散列函数的组件，如sha1，MD5等。
-2. 本项目迁移自[checksum/base32.js at master · dshaw/checksum (github.com)](https://github.com/dshaw/checksum/blob/master/checksum.js) 
+2. 本项目迁移自[checksum/checksum.js at master · dshaw/checksum (github.com)](https://github.com/dshaw/checksum/blob/master/checksum.js) 
 
 ### 1.2 项目计划
 
