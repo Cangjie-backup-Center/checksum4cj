@@ -14,7 +14,7 @@ func testChecksum(){
 }
 
 @Test
-func testchecksumFile(){
+func testChecksumFile(){
 
     @Expect(checksumFile("src/test/fixtures/dshaw.txt"), "650a94547ad8ff00d5c5e3c8d54e8503d566b8ab0029dc289b5bb4294e39b92a")
     @Expect(checksumFile("src/test/fixtures/1px.gif"), "db7164038271366318dc041126f07aafe9bf671340966f4765948d0b07f6c5cc")
@@ -28,7 +28,7 @@ func testChecksum_base64(){
 }
 
 @Test
-func testchecksumFile_base64(){
+func testChecksumFile_base64(){
     @Expect(checksumFile("src/test/fixtures/dshaw.txt",encoding: "base64"), "ZQqUVHrY/wDVxePI1U6FA9VmuKsAKdwom1u0KU45uSo=")
     @Expect(checksumFile("src/test/fixtures/1px.gif",encoding: "base64"), "23FkA4JxNmMY3AQRJvB6r+m/ZxNAlm9HZZSNCwf2xcw=")
     @AssertThrows[FSException](checksumFile("src/test/idontexist.text"))
