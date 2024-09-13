@@ -13,6 +13,7 @@ private const DEFAULT_ALGORITHM: String = "sha256"
 private const DEFAULT_ENCODING: String = "hex"
 
 public func checksum(data: String, algorithm!: String = DEFAULT_ALGORITHM, encoding!: String = DEFAULT_ENCODING): String {
+
     var instance: Digest
     let algorithmLower = algorithm.trim().toLower() // 统一转换为小写
 
@@ -38,6 +39,7 @@ public func checksum(data: String, algorithm!: String = DEFAULT_ALGORITHM, encod
 }
 
 public func checksum(data: Array<Byte>, algorithm!: String = DEFAULT_ALGORITHM, encoding!: String = DEFAULT_ENCODING): String {
+
     var instance: Digest
     let algorithmLower = algorithm.trim().toLower() // 统一转换为小写
 
@@ -63,11 +65,11 @@ public func checksum(data: Array<Byte>, algorithm!: String = DEFAULT_ALGORITHM, 
 }
 
 public func checksumFile(file: String, algorithm!: String = DEFAULT_ALGORITHM, encoding!: String = DEFAULT_ENCODING): String {
+
     if (!File.exists(file)) {
         println("Not a valid file: " + file)
         throw FSException()
     }
-
     try {
         let input: Array<Byte> = File.readFrom(file)
         let hash: String = checksum(input, algorithm: algorithm, encoding: encoding)
@@ -81,17 +83,21 @@ public func checksumFile(file: String, algorithm!: String = DEFAULT_ALGORITHM, e
 }
 
 private func calculateAndEncode(instance: Digest, data: Array<Byte>, encoding: String): String {
+    
     var md: Array<Byte> = digest(instance, data)
     return encodeResult(md, encoding)
 }
 
 private func calculateAndEncode(instance: Digest, data: String, encoding: String): String {
+
     var md: Array<Byte> = digest(instance, data)
     return encodeResult(md, encoding)
 }
 
 private func encodeResult(md: Array<Byte>, encoding: String): String {
+
     let encodingLower = encoding.trim().toLower() // 统一转换为小写
+
     if (encodingLower == "hex") {
         return toHexString(md)
     } else if (encodingLower == "base64") {

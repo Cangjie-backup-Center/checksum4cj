@@ -37,6 +37,7 @@ main(args: Array<String>): Unit {
 }
 
 func processStdin(algorithm: String, verbose: Bool, encoding: String): Unit {
+
     if (verbose) {
         println("Processing stdin...")
     }
@@ -44,7 +45,6 @@ func processStdin(algorithm: String, verbose: Bool, encoding: String): Unit {
     try {
         let input = Console.stdIn.readln() // 读取标准输入
         try {
-            println(input)
             let data = input.getOrThrow() // 获取输入数据
             let hash: String = checksum(data, algorithm: algorithm, encoding: encoding) // 计算哈希值
             println(hash)
@@ -59,11 +59,13 @@ func processStdin(algorithm: String, verbose: Bool, encoding: String): Unit {
 }
 
 func processFile(file: String, algorithm: String, verbose: Bool, encoding: String): Unit {
+
     if (verbose) {
         println("Processing file: " + file)
     }
 
     let stat: Bool = File.exists(file) // 检查文件是否存在
+
     if (!stat) {
         if (verbose) {
             println("Not a valid file: " + file)
