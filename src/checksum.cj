@@ -1,4 +1,4 @@
-package checksumcj
+package checksum4cj
 
 import crypto.digest.*
 import std.convert.*

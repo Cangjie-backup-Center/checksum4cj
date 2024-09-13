@@ -3,7 +3,7 @@
 </div>
 <p align="center">
 <img alt="" src="https://img.shields.io/badge/release-v1.0.0-brightgreen" style="display: inline-block;" />
-<img alt="" src="https://img.shields.io/badge/cjc-v0.53.4-brightgreen" style="display: inline-block;" />
+<img alt="" src="https://img.shields.io/badge/cjc-v0.55.3-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/cjcov-100.0%25-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/state-孵化-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/domain-HOS/Cloud-brightgreen" style="display: inline-block;" />
@@ -63,17 +63,17 @@
 在 `cjpm.toml` 中的 `[dependencies]` 内添加如下内容：
 
 ```toml
-checksumcj = { git = "https://gitcode.com/RainBoWli6/checksumcj" }
+checksum4cj = { git = "https://gitcode.com/RainBoWli6/checksum4cj" }
 ```
 
 添加后 `cjpm.toml` 如下所示：
 
 ```toml
 [dependencies]
-  checksumcj = { git = "https://gitcode.com/RainBoWli6/checksumcj" }
+  checksum4cj = { git = "https://gitcode.com/RainBoWli6/checksum4cj" }
 
 [package]
-  cjc-version = "0.53.4"
+  cjc-version = "0.55.3"
   compile-option = ""
   description = "nothing here"
   link-option = ""
@@ -127,7 +127,7 @@ CLI 工具支持以下参数：
 #### 3.3.1 计算给定字符串的哈希值,采用默认SHA256算法、默认Hex编码
 
 ```cangjie
-import checksumcj.*
+import checksum4cj.*
 
 main(): Int64 {
 
@@ -144,7 +144,7 @@ main(): Int64 {
 #### 3.3.2 计算给定文件的哈希值,采用默认SHA256算法、默认Hex编码
 
 ```cangjie
-import checksumcj.*
+import checksum4cj.*
 
 main(): Int64 {
     let hash1 = checksumFile("src/fixtures/dshaw.txt")
@@ -160,7 +160,7 @@ main(): Int64 {
 #### 3.3.3 计算给定字符串的哈希值,采用默认SHA256算法、Base64编码
 
 ```cangjie
-import checksumcj.*
+import checksum4cj.*
 
 main(): Int64 {
 
@@ -177,7 +177,7 @@ main(): Int64 {
 #### 3.3.4 计算给定文件的哈希值,采用默认SHA256算法、Base64编码
 
 ```cangjie
-import checksumcj.*
+import checksum4cj.*
 
 main(): Int64 {
 
@@ -191,9 +191,18 @@ main(): Int64 {
 }
 ```
 
+### 3.4 测试方式
+
+运行命令
+```shell
+cjpm test
+```
+
 ## 5参与贡献
 
 本项目由 [SIGCANGJIE / 仓颉兴趣组](https://gitcode.com/SIGCANGJIE) 实现并维护。技术支持和意见反馈请提Issue。
+
+本项目是仓颉兴趣组 [一星级里程碑项目](https://gitcode.com/SIGCANGJIE/homepage/wiki/CompentencyModel.md)。
 
 本项目基于 MIT License，欢迎给我们提交PR，欢迎参与任何形式的贡献。
 

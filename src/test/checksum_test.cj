@@ -1,8 +1,8 @@
-package checksumcj.test
+package checksum4cj.test
 
 import std.unittest.*
 import std.unittest.testmacro.*
-import checksumcj.*
+import checksum4cj.*
 import std.fs.FSException
 
 //github的所有单元测试

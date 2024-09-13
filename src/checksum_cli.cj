@@ -1,4 +1,4 @@
-package checksumcj
+package checksum4cj
 
 import crypto.crypto.*
 import std.argopt.*
@@ -13,7 +13,7 @@ import encoding.hex.*
 main(args: Array<String>): Unit {
     // 定义短参数和长参数
     let shortArgName: String = "a:e:v" // 短参数 -a 和 -v 和 -e
-    let longArgName: Array<String> = Array<String>(["--algorithm", "--encoding", "--verbose"])
+    let longArgName: Array<String> = ["--algorithm", "--encoding", "--verbose"]
 
     // 创建 ArgOpt 实例解析参数
     let ao: ArgOpt = ArgOpt(args, shortArgName, longArgName)
