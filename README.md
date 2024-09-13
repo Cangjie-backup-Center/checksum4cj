@@ -44,7 +44,7 @@
         ├── fixture
         │   ├── 1px.gif
         │   └── dshaw.txt
-    ├── checksum-cli.cj
+    ├── checksum_cli.cj
     └── checksum.cj             # 核心代码
 ```
 
@@ -94,7 +94,7 @@ cjpm build
 如果想使用 CLI 工具，需要使用以下命令进行编译：
 
 ```shell
-cjc checksum.cj checksum-cli.cj
+cjc checksum.cj checksum_cli.cj
 ```
 
 编译完成后，可以通过以下命令运行 CLI 工具：
