@@ -37,13 +37,12 @@
 ├── README.md
 ├── LICENSE
 ├── cjpm.toml
-|
+├── fixture
+│   ├── 1px.gif
+│   └── dshaw.txt
 └── src
-    └── test
-        ├── checksum_test.cj    # 测试代码
-        ├── fixture
-        │   ├── 1px.gif
-        │   └── dshaw.txt
+    ├── test
+    │   └── checksum_test.cj    # 测试代码
     ├── checksum_cli.cj
     └── checksum.cj             # 核心代码
 ```
@@ -71,7 +70,7 @@ checksum4cj = { git = "https://gitcode.com/RainBoWli6/checksum4cj" }
 ```toml
 [dependencies]
   checksum4cj = { git = "https://gitcode.com/RainBoWli6/checksum4cj" }
-
+  
 [package]
   cjc-version = "0.55.3"
   compile-option = ""
@@ -79,6 +78,7 @@ checksum4cj = { git = "https://gitcode.com/RainBoWli6/checksum4cj" }
   link-option = ""
   name = "your_package_name_here"
   output-type = "executable"
+  override-compile-option = ""
   src-dir = ""
   target-dir = ""
   version = "1.0.0"
@@ -147,10 +147,10 @@ main(): Int64 {
 import checksum4cj.*
 
 main(): Int64 {
-    let hash1 = checksumFile("src/fixtures/dshaw.txt")
+    let hash1 = checksumFile("fixtures/dshaw.txt")
     println(hash1)  //编码结果为"650a94547ad8ff00d5c5e3c8d54e8503d566b8ab0029dc289b5bb4294e39b92a"
 
-    let hash2 = checksumFile("src/fixtures/1px.gif")
+    let hash2 = checksumFile("fixtures/1px.gif")
     println(hash2)   //编码结果为"db7164038271366318dc041126f07aafe9bf671340966f4765948d0b07f6c5cc"
 
     return 0
@@ -181,10 +181,10 @@ import checksum4cj.*
 
 main(): Int64 {
 
-    let hash1 = checksumFile("src/fixtures/dshaw.txt", encoding: "base64")
+    let hash1 = checksumFile("fixtures/dshaw.txt", encoding: "base64")
     println(hash1)  //编码结果为"ZQqUVHrY/wDVxePI1U6FA9VmuKsAKdwom1u0KU45uSo="
 
-    let hash2 = checksumFile("src/fixtures/1px.gif", encoding: "base64")
+    let hash2 = checksumFile("fixtures/1px.gif", encoding: "base64")
     println(hash2)  //编码结果为"23FkA4JxNmMY3AQRJvB6r+m/ZxNAlm9HZZSNCwf2xcw="
 
     return 0
