@@ -52,6 +52,9 @@ func processStdin(algorithm: String, verbose: Bool, encoding: String): Unit {
             println("Input is None")
             println(e)
         }
+    } catch (e: IllegalArgumentException) {
+        println("Input only supports UTF-8 encoding")
+        println(e)
     } catch (e: IOException) {
         println("Failed to read from stdin due to an I/O exception.")
         println(e)
