@@ -62,14 +62,14 @@
 在 `cjpm.toml` 中的 `[dependencies]` 内添加如下内容：
 
 ```toml
-checksum4cj = { git = "https://gitcode.com/RainBoWli6/checksum4cj" }
+checksum4cj = { git = "https://gitcode.com/Cangjie-TPC/checksum4cj" }
 ```
 
 添加后 `cjpm.toml` 如下所示：
 
 ```toml
 [dependencies]
-  checksum4cj = { git = "https://gitcode.com/RainBoWli6/checksum4cj" }
+  checksum4cj = { git = "https://gitcode.com/Cangjie-TPC/checksum4cj" }
   
 [package]
   cjc-version = "0.55.3"
