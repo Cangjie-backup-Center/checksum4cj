@@ -74,7 +74,7 @@ checksum4cj = { git = "https://gitcode.com/RainBoWli6/checksum4cj" }
 [package]
   cjc-version = "0.55.3"
   compile-option = ""
-  description = "nothing here"
+  description = "Hash function calculation component in Cangjie language"
   link-option = ""
   name = "your_package_name_here"
   output-type = "executable"
